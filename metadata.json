@@ -1,0 +1,6 @@
+{
+  "name": "SonicBlue Music Player",
+  "description": "High-fidelity music streaming app featuring home recommendations, live synced lyrics, custom playlists, search discovery, user profile, and interactive audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
